@@ -5,53 +5,53 @@
         "Asia": "1A7E69FE2F49590A",
         "TW,HK,MO": "883B27204BF725D3"
     },
-    "cmdPlayerGetTokenScRsp": 2452,
-    "cmdGetEquipDataScRsp": 1744,
-    "cmdGetWeaponDataScRsp": 8256,
-    "cmdGetAvatarDataScRsp": 7398,
+    "cmdPlayerGetTokenScRsp": 1290,
+    "cmdGetEquipDataScRsp": 1336,
+    "cmdGetWeaponDataScRsp": 5358,
+    "cmdGetAvatarDataScRsp": 3943,
     "agentData": {
-        "agents": 12
+        "agents": 15
     },
     "agentInfo": {
-        "id": 7,
-        "level": 3,
-        "promotion": 6,
-        "weaponUid": 8,
-        "mindscape": 15,
-        "skills": 10,
-        "dressed_equips": 13
+        "id": 13,
+        "level": 9,
+        "promotion": 5,
+        "weaponUid": 11,
+        "mindscape": 4,
+        "skills": 7,
+        "dressed_equips": 10
     },
     "agentSkill": {
-        "skill_type": 7,
-        "level": 5
+        "skill_type": 4,
+        "level": 13
     },
     "agentEquip": {
-        "uid": 3,
-        "slot": 7
+        "uid": 1,
+        "slot": 8
     },
     "equipData": {
-        "discs": 12
+        "discs": 8
     },
     "discInfo": {
         "uid": 9,
-        "id": 1,
-        "level": 14,
-        "mainStat": 4,
-        "subStats": 8
+        "id": 3,
+        "level": 4,
+        "mainStat": 15,
+        "subStats": 10
     },
     "discStat": {
-        "key": 15,
-        "base_value": 11,
+        "key": 14,
+        "base_value": 15,
         "add_value": 6
     },
     "weaponData": {
-        "weapons": 1
+        "weapons": 12
     },
     "weaponInfo": {
-        "id": 13,
-        "uid": 12,
-        "level": 8,
-        "phase": 11,
-        "modification": 7
+        "id": 8,
+        "uid": 10,
+        "level": 11,
+        "phase": 12,
+        "modification": 14
     }
 }
