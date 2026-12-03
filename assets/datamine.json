@@ -3,7 +3,8 @@
         "Europe": "9543521FC9C8CAED",
         "America": "50C21982AC009AF2",
         "Asia": "1A7E69FE2F49590A",
-        "TW,HK,MO": "883B27204BF725D3"
+        "TW,HK,MO": "883B27204BF725D3",
+        "CN": "E22C13DFFEA641FE"
     },
     "cmdPlayerGetTokenScRsp": 1290,
     "cmdGetEquipDataScRsp": 1336,
